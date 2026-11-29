@@ -3,21 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Оля — ведущий аналитик отдела киберустойчивости Газпром ЦР. Пентест, анализ уязвимостей и повышение киберустойчивости.">
-  <title>Оля | Ведущий аналитик киберустойчивости</title>
+  <meta name="description" content="Оля — ведущий специалист по тестированию на проникновение в Газпромнефть-ЦР. Пентест веб-приложений и инфраструктуры, отчётность и рекомендации по усилению защиты.">
+  <title>Оля — пентестер | Газпромнефть-ЦР</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
   <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="Главная навигация">
-      <a class="logo" href="#home" aria-label="На главную">
-        <span class="logo-mark">&gt;_</span>
-        <span>Оля</span>
-      </a>
+      <a class="logo" href="#home" aria-label="На главную">Оля<span class="logo-dot">.</span></a>
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Открыть меню">
         <span></span><span></span><span></span>
       </button>
@@ -34,161 +31,146 @@
     <section class="hero section" id="home">
       <div class="container hero-grid">
         <div class="hero-content">
-          <p class="eyebrow">Киберустойчивость · Пентест · Аналитика</p>
-          <h1>Привет, я Оля — <span class="accent">ведущий аналитик</span> отдела киберустойчивости</h1>
+          <p class="eyebrow">Пентест / Газпромнефть-ЦР</p>
+          <h1>Оля<br><span class="hero-role">Ведущий специалист по тестированию на проникновение</span></h1>
           <p class="hero-text">
-            Работаю в Газпром ЦР и занимаюсь практической проверкой защищённости систем: от анализа поверхности атаки до понятных рекомендаций для команд разработки и эксплуатации. Мне важно не просто найти уязвимость, а помочь сделать систему устойчивее.
+            Работаю в отделе киберустойчивости Газпромнефть-ЦР. Основное направление — пентест: проверяю веб-приложения и инфраструктуру, ищу реальные векторы атак и помогаю командам устранять уязвимости до того, как ими воспользуются злоумышленники.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contacts">Связаться со мной</a>
-            <a class="btn btn-secondary" href="#portfolio">Смотреть направления</a>
+            <a class="btn btn-primary" href="#contacts">Связаться</a>
+            <a class="btn btn-secondary" href="#portfolio">Направления работы</a>
           </div>
-          <div class="hero-stats" aria-label="Ключевые факты">
-            <div class="stat">
-              <span class="stat-value">Pentest</span>
-              <span class="stat-label">веб и инфраструктура</span>
+          <dl class="hero-facts">
+            <div class="fact">
+              <dt>Фокус</dt>
+              <dd>Тестирование на проникновение</dd>
             </div>
-            <div class="stat">
-              <span class="stat-value">Risk</span>
-              <span class="stat-label">оценка и приоритизация</span>
+            <div class="fact">
+              <dt>Объекты</dt>
+              <dd>Веб-приложения и инфраструктура</dd>
             </div>
-            <div class="stat">
-              <span class="stat-value">Report</span>
-              <span class="stat-label">понятные выводы бизнесу</span>
+            <div class="fact">
+              <dt>Результат</dt>
+              <dd>Отчёт, риски, рекомендации</dd>
             </div>
-          </div>
+          </dl>
         </div>
-        <div class="hero-visual">
-          <div class="photo-card">
-            <picture>
-              <source srcset="assets/img/photo.webp" type="image/webp">
-              <img src="assets/img/photo.jpg" alt="Фотография Оли на рабочем месте" class="hero-photo" width="1200" height="900" loading="eager">
-            </picture>
-            <div class="photo-badge">
-              <span class="badge-dot"></span>
-              Газпром ЦР · Отдел киберустойчивости
-            </div>
-          </div>
-        </div>
+
+        <figure class="hero-figure">
+          <picture>
+            <source srcset="assets/img/photo.webp" type="image/webp">
+            <img src="assets/img/photo.jpg" alt="Оля, ведущий специалист по тестированию на проникновение" class="hero-photo" width="1200" height="900" loading="eager">
+          </picture>
+          <figcaption class="photo-caption">
+            <span class="caption-label">Место работы</span>
+            <span class="caption-value">Газпромнефть-ЦР, отдел киберустойчивости</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="about">
+    <section class="section section-border" id="about">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow">Обо мне</p>
-          <h2>Аналитика, которая помогает защищать</h2>
-          <p class="section-lead">Совмещаю технический взгляд пентестера и аналитический подход: важно не только воспроизвести проблему, но и объяснить её влияние, приоритет и путь устранения.</p>
+          <h2>Практический пентест вместо формальной проверки</h2>
+          <p class="section-lead">Моя задача — не просто составить список находок, а показать, как уязвимость может быть использована на практике и что с этим делать в первую очередь.</p>
         </div>
+
         <div class="about-grid">
-          <article class="card about-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
-            </div>
-            <h3>Чем я занимаюсь</h3>
-            <p>Провожу тестирование на проникновение, анализирую конфигурации и архитектурные решения, проверяю гипотезы об уязвимостях и готовлю отчёты с доказательствами, оценкой риска и рекомендациями по устранению.</p>
+          <article class="info-card">
+            <p class="info-num">01</p>
+            <h3>Что делаю</h3>
+            <p>Провожу тестирование на проникновение веб-приложений и инфраструктуры: разведка, проверка гипотез, эксплуатация уязвимостей в рамках согласованного scope и фиксация воспроизводимых доказательств.</p>
           </article>
-          <article class="card about-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/><path d="M8 11h6"/></svg>
-            </div>
-            <h3>Как я работаю</h3>
-            <p>Начинаю с понимания цели и границ проверки, затем собираю данные, подтверждаю находки воспроизводимыми шагами и фиксирую результат так, чтобы им могли воспользоваться и технические специалисты, и руководители.</p>
+          <article class="info-card">
+            <p class="info-num">02</p>
+            <h3>Как работаю</h3>
+            <p>Начинаю с целей и ограничений проверки, затем выстраиваю сценарии атак, подтверждаю находки технически и оцениваю их реальное влияние на систему и бизнес-процесс.</p>
           </article>
-          <article class="card about-card">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M7 16V8"/><path d="M12 16V5"/><path d="M17 16v-7"/></svg>
-            </div>
-            <h3>Что для меня важно</h3>
-            <p>Кибербезопасность — это не список «красных» находок, а системная работа. Ценность пентеста раскрывается тогда, когда после него команда понимает, что исправлять в первую очередь и почему это действительно важно.</p>
+          <article class="info-card">
+            <p class="info-num">03</p>
+            <h3>Что получает команда</h3>
+            <p>Понятный отчёт: где находится проблема, как её воспроизвести, какой у неё риск и какие шаги нужны для устранения. После пентеста у команды остаётся конкретный план действий.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="portfolio">
+    <section class="section" id="portfolio">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading section-heading-left">
           <p class="eyebrow">Портфолио</p>
-          <h2>Направления и рабочие артефакты</h2>
-          <p class="section-lead">Ниже — примеры областей, в которых я работаю. Галерея отражает типовые задачи: от разведки и проверки веб-приложений до отчётности и контроля устранения рисков.</p>
+          <h2>Направления работы</h2>
+          <p class="section-lead">Примеры задач, с которыми я работаю в рамках пентеста и повышения киберустойчивости.</p>
         </div>
 
         <div class="gallery-grid">
           <figure class="gallery-item">
-            <img src="assets/img/gallery-web.svg" alt="Иллюстрация: тестирование веб-приложений" loading="lazy" width="800" height="600">
+            <img src="assets/img/gallery-web.svg" alt="Схема тестирования веб-приложения" loading="lazy" width="800" height="600">
             <figcaption>
               <h3>Веб-пентест</h3>
-              <p>Проверка логики, авторизации, входных данных и типовых веб-уязвимостей.</p>
+              <p>Проверка авторизации, логики, входных данных и контроля доступа.</p>
             </figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/img/gallery-infra.svg" alt="Иллюстрация: анализ инфраструктуры" loading="lazy" width="800" height="600">
+            <img src="assets/img/gallery-infra.svg" alt="Схема анализа инфраструктуры" loading="lazy" width="800" height="600">
             <figcaption>
-              <h3>Инфраструктура</h3>
-              <p>Анализ открытых сервисов, конфигураций и путей повышения привилегий.</p>
+              <h3>Инфраструктурный пентест</h3>
+              <p>Анализ сервисов, конфигураций, сетевой доступности и путей эскалации.</p>
             </figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/img/gallery-report.svg" alt="Иллюстрация: аналитический отчёт" loading="lazy" width="800" height="600">
+            <img src="assets/img/gallery-report.svg" alt="Схема отчёта по результатам тестирования" loading="lazy" width="800" height="600">
             <figcaption>
-              <h3>Отчётность</h3>
-              <p>Структурированные отчёты с рисками, доказательствами и шагами воспроизведения.</p>
+              <h3>Отчёт и рекомендации</h3>
+              <p>Воспроизводимые находки, оценка риска и понятные шаги по исправлению.</p>
             </figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/img/gallery-threat.svg" alt="Иллюстрация: моделирование угроз" loading="lazy" width="800" height="600">
+            <img src="assets/img/gallery-threat.svg" alt="Схема моделирования угроз" loading="lazy" width="800" height="600">
             <figcaption>
-              <h3>Моделирование угроз</h3>
-              <p>Поиск вероятных сценариев атаки и приоритизация защитных мер.</p>
+              <h3>Моделирование атак</h3>
+              <p>Разбор вероятных сценариев атаки и приоритизация защитных мер.</p>
             </figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="assets/img/gallery-team.svg" alt="Иллюстрация: взаимодействие с командой" loading="lazy" width="800" height="600">
+            <img src="assets/img/gallery-team.svg" alt="Схема взаимодействия с командой" loading="lazy" width="800" height="600">
             <figcaption>
-              <h3>Взаимодействие</h3>
-              <p>Диалог с командами разработки и эксплуатации для понятного устранения находок.</p>
+              <h3>Работа с командой</h3>
+              <p>Передача результатов разработки и эксплуатации для реального устранения рисков.</p>
             </figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contacts">
+    <section class="section section-border" id="contacts">
       <div class="container contacts-grid">
-        <div>
+        <div class="contacts-info">
           <p class="eyebrow">Контакты</p>
-          <h2>Обсудим задачу по киберустойчивости</h2>
-          <p class="section-lead left">Если нужна консультация, разбор подхода к проверке или обсуждение сотрудничества — оставь сообщение через форму. Я отвечу после ознакомления с запросом.</p>
+          <h2>Связаться со мной</h2>
+          <p class="section-lead left">Если нужна консультация по пентесту или вы хотите обсудить задачу по проверке защищённости, напишите через форму или по контактам ниже.</p>
+
           <div class="contact-list">
             <a class="contact-item" href="tel:+79991234567">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.17 8.81 19.8 19.8 0 0 1 .1 4.18 2 2 0 0 1 2.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L6.09 10a16 16 0 0 0 7.91 7.91l1.25-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9z"/></svg>
-              </span>
-              <span>
-                <strong>Телефон</strong>
-                <span>+7 (999) 123-45-67</span>
-              </span>
+              <span class="contact-label">Телефон</span>
+              <span class="contact-value">+7 (999) 123-45-67</span>
             </a>
             <a class="contact-item" href="mailto:olya.cyber@example.com">
-              <span class="contact-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
-              </span>
-              <span>
-                <strong>Email</strong>
-                <span>olya.cyber@example.com</span>
-              </span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">olya.cyber@example.com</span>
             </a>
           </div>
-          <p class="contact-note">Контактные данные в демо-версии можно заменить на актуальные перед публикацией отчёта.</p>
+          <p class="contact-note">Контактные данные в демо-версии можно заменить на актуальные перед публикацией.</p>
         </div>
 
-        <div class="card form-card">
+        <div class="form-card">
           <h3>Форма обратной связи</h3>
           <form id="contact-form" novalidate>
             <label class="field">
               <span>Имя</span>
-              <input type="text" name="name" id="name" autocomplete="name" placeholder="Как к вам обращаться?" required>
+              <input type="text" name="name" id="name" autocomplete="name" placeholder="Ваше имя" required>
             </label>
             <label class="field">
               <span>Email</span>
@@ -196,7 +178,7 @@
             </label>
             <label class="field">
               <span>Сообщение</span>
-              <textarea name="message" id="message" rows="5" placeholder="Кратко опишите задачу или вопрос" required></textarea>
+              <textarea name="message" id="message" rows="5" placeholder="Кратко опишите задачу" required></textarea>
             </label>
             <button type="submit" class="btn btn-primary btn-full">Отправить сообщение</button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
@@ -208,16 +190,16 @@
 
   <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <a class="logo footer-logo" href="#home"><span class="logo-mark">&gt;_</span><span>Оля</span></a>
-        <p class="footer-text">Ведущий аналитик отдела киберустойчивости Газпром ЦР. Практический пентест, аналитика рисков и понятные рекомендации по защите систем.</p>
+      <div class="footer-brand">
+        <a class="logo" href="#home">Оля<span class="logo-dot">.</span></a>
+        <p class="footer-text">Ведущий специалист по тестированию на проникновение, отдел киберустойчивости Газпромнефть-ЦР.</p>
       </div>
-      <div class="footer-links">
+      <div class="footer-col">
         <p class="footer-title">Контакты</p>
         <a href="tel:+79991234567">+7 (999) 123-45-67</a>
         <a href="mailto:olya.cyber@example.com">olya.cyber@example.com</a>
       </div>
-      <div class="footer-links">
+      <div class="footer-col">
         <p class="footer-title">Соцсети</p>
         <div class="socials">
           <a class="social-link" href="https://t.me/placeholder_olya" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
@@ -230,7 +212,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="year"></span> Оля. Сайт-визитка создан в учебных и профессиональных целях.</p>
+      <p>© <span id="year"></span> Оля. Сайт-визитка.</p>
     </div>
   </footer>
 
