@@ -23,5 +23,5 @@
   </g>
   <circle cx="400" cy="280" r="58" fill="none" stroke="#6ee7b7" stroke-width="2" opacity=".35"/>
   <circle cx="400" cy="280" r="78" fill="none" stroke="#6ee7b7" stroke-width="1.5" opacity=".18"/>
-  <text x="120" y="520" font-family="Arial,sans-serif" font-size="28" fill="#e8eefc" font-weight="700">Анализ инфраструктуры</text>
+  <text x="120" y="520" font-family="Arial,sans-serif" font-size="28" fill="#e8eefc" font-weight="700">Инфраструктурный пентест</text>
 </svg>
