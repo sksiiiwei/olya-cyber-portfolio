@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#14213d"/><stop offset="100%" stop-color="#0b1020"/></linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6ee7b7"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg1)"/>
+  <g opacity=".12" stroke="#fff"><path d="M0 100h800M0 200h800M0 300h800M0 400h800M0 500h800M100 0v600M200 0v600M300 0v600M400 0v600M500 0v600M600 0v600M700 0v600"/></g>
+  <rect x="120" y="110" width="560" height="360" rx="18" fill="#18233d" stroke="rgba(255,255,255,.12)"/>
+  <rect x="120" y="110" width="560" height="52" rx="18" fill="#1d2945"/>
+  <rect x="120" y="144" width="560" height="18" fill="#1d2945"/>
+  <circle cx="152" cy="136" r="7" fill="#fca5a5"/><circle cx="176" cy="136" r="7" fill="#fcd34d"/><circle cx="200" cy="136" r="7" fill="#6ee7b7"/>
+  <rect x="250" y="126" width="300" height="20" rx="10" fill="rgba(255,255,255,.08)"/>
+  <text x="265" y="140" font-family="monospace" font-size="12" fill="#a8b3cc">https://app.example.local/login</text>
+  <rect x="160" y="200" width="220" height="34" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.1)"/>
+  <rect x="160" y="250" width="220" height="34" rx="8" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.1)"/>
+  <rect x="160" y="304" width="120" height="38" rx="10" fill="url(#acc1)"/>
+  <text x="192" y="328" font-family="Arial,sans-serif" font-size="14" fill="#062016" font-weight="700">Sign in</text>
+  <text x="174" y="222" font-family="monospace" font-size="13" fill="#6ee7b7">admin' OR 1=1 --</text>
+  <text x="174" y="272" font-family="monospace" font-size="13" fill="#a8b3cc">••••••••</text>
+  <rect x="430" y="200" width="210" height="220" rx="14" fill="rgba(96,165,250,.08)" stroke="rgba(96,165,250,.25)"/>
+  <text x="450" y="230" font-family="Arial,sans-serif" font-size="14" fill="#60a5fa" font-weight="700">Findings</text>
+  <text x="450" y="260" font-family="Arial,sans-serif" font-size="13" fill="#e8eefc">• Input validation</text>
+  <text x="450" y="286" font-family="Arial,sans-serif" font-size="13" fill="#e8eefc">• Auth flow review</text>
+  <text x="450" y="312" font-family="Arial,sans-serif" font-size="13" fill="#e8eefc">• Session handling</text>
+  <text x="450" y="338" font-family="Arial,sans-serif" font-size="13" fill="#e8eefc">• Access control</text>
+  <path d="M535 360l18 18 36-36" fill="none" stroke="#6ee7b7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="120" y="520" font-family="Arial,sans-serif" font-size="28" fill="#e8eefc" font-weight="700">Тестирование веб-приложений</text>
+</svg>

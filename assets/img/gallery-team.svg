@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#132038"/><stop offset="100%" stop-color="#0a101d"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg5)"/>
+  <g fill="#18233d" stroke="rgba(255,255,255,.12)">
+    <rect x="110" y="250" width="160" height="180" rx="18"/>
+    <rect x="320" y="220" width="160" height="210" rx="18"/>
+    <rect x="530" y="250" width="160" height="180" rx="18"/>
+  </g>
+  <g fill="#60a5fa">
+    <circle cx="190" cy="210" r="34"/><circle cx="400" cy="180" r="38" fill="#6ee7b7"/><circle cx="610" cy="210" r="34"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#e8eefc">
+    <text x="190" y="295" font-size="16" font-weight="700">Dev</text>
+    <text x="400" y="265" font-size="16" font-weight="700">Security</text>
+    <text x="610" y="295" font-size="16" font-weight="700">Ops</text>
+    <text x="190" y="325" font-size="12" fill="#a8b3cc">исправления</text>
+    <text x="400" y="295" font-size="12" fill="#a8b3cc">проверка и риск</text>
+    <text x="610" y="325" font-size="12" fill="#a8b3cc">внедрение</text>
+  </g>
+  <g stroke="#6ee7b7" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M270 330h50M480 330h50"/>
+    <path d="M305 320l15 10-15 10M515 320l15 10-15 10"/>
+  </g>
+  <text x="120" y="520" font-family="Arial,sans-serif" font-size="28" fill="#e8eefc" font-weight="700">Взаимодействие с командами</text>
+</svg>

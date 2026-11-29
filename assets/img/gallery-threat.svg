@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs><linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#141b32"/><stop offset="100%" stop-color="#090d19"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#bg4)"/>
+  <path d="M400 95l185 75v135c0 110-74 175-185 215-111-40-185-105-185-215V170z" fill="rgba(96,165,250,.08)" stroke="#60a5fa" stroke-width="3"/>
+  <path d="M400 140l135 55v100c0 80-54 127-135 158-81-31-135-78-135-158V195z" fill="rgba(110,231,183,.08)" stroke="#6ee7b7" stroke-width="2"/>
+  <path d="M400 235l-55 95h110z" fill="rgba(252,165,165,.12)" stroke="#fca5a5" stroke-width="3" stroke-linejoin="round"/>
+  <text x="400" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="44" fill="#fca5a5" font-weight="700">!</text>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#e8eefc">
+    <text x="120" y="180">Phishing</text><text x="610" y="180">Misconfig</text>
+    <text x="95" y="360">Privilege escalation</text><text x="590" y="360">Data leak</text>
+  </g>
+  <g stroke="rgba(255,255,255,.25)" stroke-width="1.5">
+    <path d="M185 175l95 45M615 175l-95 45M210 355l75-40M590 355l-75-40"/>
+  </g>
+  <text x="120" y="520" font-family="Arial,sans-serif" font-size="28" fill="#e8eefc" font-weight="700">Моделирование угроз</text>
+</svg>
