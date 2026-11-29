@@ -81,7 +81,7 @@ a { color: inherit; }
 .nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   min-height: 4.25rem;
   gap: 1.5rem;
 }
@@ -498,6 +498,7 @@ a { color: inherit; }
 }
 @media (max-width: 640px) {
   .section { padding: 4rem 0; }
+  .nav { justify-content: flex-end; }
   .nav-toggle { display: inline-block; }
   .nav-menu {
     display: none;
